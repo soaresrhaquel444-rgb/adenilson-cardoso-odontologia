@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Dr. Adenilson Cardoso | Odontologia em Parintins/AM</title>
+<meta name="description" content="Dr. Adenilson Cardoso, cirurgião-dentista em Parintins/AM, CRO-AM 11009. Harmonização orofacial, facetas em resina e clínica geral, com consultório próprio e agendamento direto pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#063B36; --ink-2:#0A4F47; --ink-3:#12705F;
+    --lav:#D8C39A; --lav-2:#F0E4C8; --lav-deep:#96762F;
+    --lilac:#E7EFEA; --paper:#FCFBF7; --stone:#D9E2DA; --muted:#5C6B66;
+    --wa:#1FAA55; --wa-dark:#178A44;
+    color-scheme: light;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--paper); color:var(--ink); line-height:1.65;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--lav-deep);margin-bottom:16px}
+  .lead{font-size:17.5px;color:#33423E;max-width:640px}
+  section h2{font-size:clamp(32px,4.6vw,46px);font-weight:600;line-height:1.15;margin-bottom:18px}
+  .center{text-align:center}
+  .center .lead{margin:0 auto}
+
+  header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(6,59,54,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .header-in{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:14px;min-height:44px}
+  .brand-mark{width:44px;height:44px;flex:0 0 44px;border:1px solid var(--lav);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;font-weight:700;color:var(--lav-2);letter-spacing:.04em}
+  .brand-text{line-height:1.15}
+  .brand-name{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:700;color:#F5EFE0;letter-spacing:.02em;white-space:nowrap}
+  .brand-sub{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--lav)}
+  nav.main{display:flex;align-items:center;gap:30px}
+  nav.main a{color:#E8EFE6;font-size:14.5px;font-weight:500;padding:10px 2px;transition:color .2s}
+  nav.main a:hover{color:var(--lav-2)}
+  nav.main a.btn-wa{padding:12px 22px;color:#fff}
+  .btn-wa{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px;min-height:46px;transition:background .2s,transform .2s;box-shadow:0 8px 22px rgba(31,170,85,.28)}
+  .btn-wa:hover{background:var(--wa-dark);transform:translateY(-1px)}
+  .btn-wa svg{width:19px;height:19px;flex:0 0 19px;fill:#fff}
+  .btn-wa.big{font-size:17px;padding:16px 34px;min-height:56px}
+  .btn-wa.big svg{width:22px;height:22px;flex-basis:22px}
+
+  .hero{position:relative;background:var(--ink);color:#F5EFE0;padding:196px 0 142px;text-align:center;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 18%, rgba(216,195,154,.20), transparent 65%),radial-gradient(ellipse 55% 45% at 85% 90%, rgba(18,112,95,.55), transparent 70%),radial-gradient(ellipse 45% 40% at 8% 85%, rgba(10,79,71,.9), transparent 70%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 120px,#000 calc(100% - 120px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 120px,#000 calc(100% - 120px),transparent 100%)}
+  .hero-mono{position:absolute;top:50%;left:50%;transform:translate(-50%,-58%);font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:min(62vw,540px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(240,228,200,.16);pointer-events:none;user-select:none;letter-spacing:.02em}
+  .hero-in{position:relative;max-width:900px;margin:0 auto;padding:0 24px}
+  .hero-rule{width:64px;height:1px;background:var(--lav);margin:0 auto 34px;position:relative}
+  .hero-rule::after{content:"";position:absolute;top:50%;left:50%;width:7px;height:7px;background:var(--lav);transform:translate(-50%,-50%) rotate(45deg)}
+  .hero h1{font-size:clamp(44px,8vw,84px);font-weight:600;line-height:1.1;margin-bottom:48px}
+  .hero h1 em{font-style:italic;color:var(--lav-2)}
+  .curve{display:block;width:100%;height:72px;margin:-1px 0;border:0}
+  .curve.flip{transform:scaleY(-1)}
+
+  .intro{background:var(--paper);padding:84px 0 96px}
+  .intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+  .fact{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--stone)}
+  .fact:first-child{padding-top:6px}
+  .fact:last-child{border-bottom:0}
+  .fact svg{width:22px;height:22px;flex:0 0 22px;stroke:var(--lav-deep);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+  .fact strong{display:block;font-size:16.5px;margin-bottom:2px}
+  .fact span{color:var(--muted);font-size:15px}
+
+  .areas{background:var(--lilac);padding:88px 0 100px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+  .card{position:relative;background:var(--paper);border:1px solid var(--stone);border-radius:18px;padding:36px 34px 32px}
+  .card-num{position:absolute;top:26px;right:30px;font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;font-weight:700;color:var(--lav-deep)}
+  .card-icon{width:56px;height:56px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .card-icon svg{width:27px;height:27px;stroke:var(--lav-2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:27px;font-weight:600;margin-bottom:10px}
+  .card p{color:#33423E;font-size:15.5px;margin-bottom:18px}
+  .card ul{list-style:none}
+  .card li{position:relative;padding:5px 0 5px 22px;font-size:15px;color:#33423E}
+  .card li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;background:var(--lav-deep);transform:rotate(45deg)}
+
+  .diff{background:var(--paper);padding:88px 0 100px}
+  .diff-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 56px;margin-top:48px}
+  .diff-item{display:flex;gap:18px;padding:10px 0}
+  .d-icon{width:52px;height:52px;flex:0 0 52px;border-radius:50%;border:1px solid var(--stone);background:var(--lilac);display:flex;align-items:center;justify-content:center}
+  .d-icon svg{width:24px;height:24px;stroke:var(--lav-deep);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .diff-item h3{font-size:23px;font-weight:600;margin-bottom:6px}
+  .diff-item p{color:#33423E;font-size:15.5px}
+
+  .about{background:var(--ink);color:#F5EFE0;padding:92px 0 104px;position:relative;overflow:hidden}
+  .about::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 12% 20%, rgba(216,195,154,.16), transparent 65%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%)}
+  .about-grid{position:relative;display:grid;grid-template-columns:400px 1fr;gap:68px;align-items:center}
+  .about-media{position:relative}
+  .photo-slot{aspect-ratio:3/4;border:1px solid rgba(216,195,154,.45);border-radius:20px;overflow:hidden}
+  .photo-slot img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo-empty{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:36px;background:linear-gradient(160deg,var(--ink-2),var(--ink));color:var(--lav-2)}
+  .photo-empty .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:88px;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(216,195,154,.55)}
+  .photo-empty strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;font-weight:600;color:#F5EFE0}
+  .photo-empty span{font-size:14.5px;color:#C9D8CE;max-width:260px}
+  .cro-badge{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:9px;background:var(--lav);color:var(--ink);font-weight:700;font-size:14.5px;letter-spacing:.04em;padding:11px 22px;border-radius:999px;white-space:nowrap;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+  .cro-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+  .about-copy .kicker{color:var(--lav-2)}
+  .about-copy p{color:#E8EFE6;font-size:17px;text-align:justify;margin-bottom:18px}
+  .about-copy p:last-child{margin-bottom:0}
+  .about-copy strong{color:#F5EFE0}
+
+  .cta{background:var(--paper);padding:88px 0 96px;text-align:center}
+  .cta h2{max-width:760px;margin-left:auto;margin-right:auto}
+  .cta .lead{margin:0 auto 40px}
+
+  .contact{background:var(--lilac);padding:88px 0 100px}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;margin-top:48px;align-items:start}
+  .contact-list{display:flex;flex-direction:column;gap:14px}
+  .contact-item{display:flex;gap:16px;align-items:center;background:var(--paper);border:1px solid var(--stone);border-radius:16px;padding:20px 22px;min-height:76px}
+  a.contact-item{transition:border-color .2s,transform .2s}
+  a.contact-item:hover{border-color:var(--lav);transform:translateY(-1px)}
+  .c-icon{width:48px;height:48px;flex:0 0 48px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;color:var(--lav-2)}
+  .c-icon svg{width:22px;height:22px;stroke:var(--lav-2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .c-icon.wa-bg{background:var(--wa)}
+  .c-icon.wa-bg svg{fill:#fff;stroke:none}
+  .contact-item small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--lav-deep);margin-bottom:2px}
+  .contact-item strong{display:block;font-size:17px;line-height:1.3}
+  .contact-item .sub{display:block;color:var(--muted);font-size:14px}
+  .map-box{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--stone);background:var(--paper);min-height:420px}
+  .map-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:32px;color:var(--muted)}
+  .map-fallback svg{width:44px;height:44px;stroke:var(--ink-3);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .map-fallback strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;color:var(--ink)}
+  .map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .map-link{position:absolute;right:16px;bottom:16px;z-index:2;background:var(--ink);color:#F5EFE0;font-size:14px;font-weight:600;padding:12px 20px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 10px 24px rgba(6,59,54,.3)}
+  .map-link:hover{background:var(--ink-2)}
+  .map-note{margin-top:16px;color:var(--muted);font-size:14.5px}
+
+  footer{background:var(--ink);color:#DCE8DF;padding:68px 0 40px}
+  .footer-grid{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:48px;padding-bottom:44px}
+  .footer-brand .brand-name{font-size:27px}
+  .footer-brand p{margin-top:16px;font-size:15px;max-width:320px}
+  .footer-links{display:flex;flex-direction:column;gap:6px}
+  .footer-links a{padding:8px 0;font-size:15px;min-height:36px;display:inline-flex;align-items:center}
+  .footer-links a:hover{color:var(--lav-2)}
+  .footer-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(216,195,154,.25);padding-top:26px;font-size:13.5px;color:#A9BFA9}
+
+  .float-wa{position:fixed;right:20px;bottom:calc(20px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(31,170,85,.4);transition:background .2s,transform .2s}
+  .float-wa:hover{background:var(--wa-dark);transform:translateY(-2px)}
+  .float-wa svg{width:30px;height:30px;fill:#fff}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn-wa,.float-wa,a.contact-item{transition:none}
+  }
+  @media (max-width:900px){
+    nav.main a:not(.btn-wa){display:none}
+    .intro-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .about-grid{grid-template-columns:1fr;gap:56px}
+    .about-media{max-width:380px;margin:0 auto;width:100%}
+    .footer-grid{grid-template-columns:1fr;gap:32px}
+  }
+  @media (max-width:640px){
+    .header-in{padding:12px 18px}
+    .brand-name{font-size:20px}
+    .brand-mark{width:40px;height:40px;flex-basis:40px;font-size:17px}
+    nav.main a.btn-wa{padding:11px 18px;font-size:14px}
+    .hero{padding:156px 0 108px}
+    .curve{height:48px}
+    .intro,.areas,.diff,.cta,.contact{padding:64px 0 76px}
+    .about{padding:70px 0 88px}
+    .cards,.diff-grid{grid-template-columns:1fr}
+    .card{padding:30px 26px 28px}
+    .map-box{min-height:340px}
+    .float-wa{width:56px;height:56px;right:16px}
+  }
+</style>
+</head>
+<body>
+
+<header><div class="header-in">
+<a class="brand" href="#inicio" aria-label="Dr. Adenilson Cardoso Odontologia, início"><span class="brand-mark">AC</span><span class="brand-text"><span class="brand-name">Adenilson Cardoso</span><br><span class="brand-sub">Odontologia</span></span></a>
+<nav class="main" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#areas">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+<a class="btn-wa" href="https://wa.me/5592992431340" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a></nav>
+</div></header>
+
+<section class="hero" id="inicio"><div class="hero-mono" aria-hidden="true">AC</div><div class="hero-in">
+<div class="hero-rule" aria-hidden="true"></div>
+<h1>Cuidamos do seu sorriso <em>com dedicação</em></h1>
+<a class="btn-wa big" href="https://wa.me/5592992431340" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Agendar pelo WhatsApp</a>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--ink)"/></svg>
+
+<section class="intro"><div class="wrap intro-grid">
+<div class="reveal"><p class="kicker">Apresentação</p><h2>Odontologia estética e clínica em Parintins, em consultório próprio</h2>
+<p class="lead">O Dr. Adenilson Cardoso é cirurgião-dentista formado pela UEA e atende em Parintins/AM, em consultório próprio inaugurado em novembro de 2026. Está se especializando em harmonização orofacial e trabalha com facetas em resina e clínica geral, com avaliação individual de cada caso e agendamento direto pelo WhatsApp.</p></div>
+<div class="reveal">
+<div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><div><strong>Parintins/AM</strong><span>Consultório próprio na Rua das Orquídeas, 123, Conj. João Novo</span></div></div>
+<div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5h.01M15 9.5h.01"/></svg><div><strong>Harmonização, facetas e clínica geral</strong><span>Estética do sorriso e cuidado com a saúde bucal no mesmo lugar</span></div></div>
+<div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5"/></svg><div><strong>Contato direto com o dentista</strong><span>Quem atende e acompanha o seu caso é o próprio Dr. Adenilson</span></div></div>
+</div>
+</div></section>
+<svg class="curve flip" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--lilac)"/></svg>
+
+<section class="areas" id="areas"><div class="wrap">
+<div class="center reveal"><p class="kicker">Serviços</p><h2>Como o consultório cuida de você</h2>
+<p class="lead">Harmonização orofacial, facetas em resina e clínica geral, com planejamento individual para cada sorriso.</p></div>
+<div class="cards">
+<article class="card reveal"><p class="card-num">01</p><div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5h.01M15 9.5h.01"/></svg></div><h3>Harmonização Orofacial</h3><p>Procedimentos estéticos da face com planejamento individual, respeitando a naturalidade de cada rosto.</p><ul><li>Preenchimento labial</li><li>Toxina botulínica</li><li>Bioestimulador de colágeno</li><li>Avaliação e planejamento do caso</li></ul></article>
+<article class="card reveal"><p class="card-num">02</p><div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4L12 3Z"/><path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1Z"/></svg></div><h3>Facetas em Resina</h3><p>Estética do sorriso com resina composta, desenhada para o seu rosto depois de uma avaliação cuidadosa.</p><ul><li>Facetas em resina composta</li><li>Fechamento de diastema</li><li>Clareamento dental</li><li>Restaurações estéticas</li></ul></article>
+<article class="card reveal"><p class="card-num">03</p><div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 4.8 3.4 8.4 8 10 4.6-1.6 8-5.2 8-10V6l-8-3Z"/><path d="M12 8.5v6M9 11.5h6"/></svg></div><h3>Clínica Geral</h3><p>O cuidado completo com a saúde bucal, da prevenção ao tratamento, com explicação clara em cada etapa.</p><ul><li>Limpeza e raspagem</li><li>Restaurações</li><li>Extração de sisos</li><li>Avaliação e plano de tratamento</li></ul></article>
+</div>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--lilac)"/></svg>
+
+<section class="diff"><div class="wrap">
+<div class="reveal"><p class="kicker">Como é o atendimento</p><h2>Direto, sem intermediários</h2></div>
+<div class="diff-grid">
+<div class="diff-item reveal"><div class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5"/></svg></div><div><h3>Atendimento direto com o dentista</h3><p>A conversa é com o próprio Dr. Adenilson, do agendamento ao acompanhamento do tratamento.</p></div></div>
+<div class="diff-item reveal"><div class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></div><div><h3>Consultório próprio em Parintins</h3><p>Espaço novo, inaugurado em novembro de 2026, na Rua das Orquídeas, 123, Conj. João Novo.</p></div></div>
+<div class="diff-item reveal"><div class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/><path d="M8.5 11h7M8.5 14h4"/></svg></div><div><h3>Agendamento pelo WhatsApp</h3><p>O número é do próprio Dr. Adenilson: (92) 99243-1340. É só chamar e combinar o melhor horário.</p></div></div>
+<div class="diff-item reveal"><div class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><div><h3>Formação e atualização constantes</h3><p>Cirurgião-dentista pela UEA, em especialização em harmonização orofacial, com planejamento explicado em linguagem clara.</p></div></div>
+</div>
+</div></section>
+<svg class="curve flip" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--ink)"/></svg>
+
+<section class="about" id="sobre"><div class="wrap about-grid">
+<div class="about-media reveal">
+<div class="photo-slot">
+<div class="photo-empty" role="img" aria-label="Espaço reservado para a foto real do Dr. Adenilson Cardoso"><span class="mono" aria-hidden="true">AC</span><strong>Foto do Dr. Adenilson</strong><span>Espaço reservado para a foto real dele, no formato 3:4.</span></div>
+</div>
+<span class="cro-badge"><span class="dot" aria-hidden="true"></span>CRO-AM 11009</span>
+</div>
+<div class="about-copy reveal"><p class="kicker">Sobre</p><h2>Dr. Adenilson Cardoso</h2>
+<p>O Dr. Adenilson Cardoso é cirurgião-dentista formado pela Universidade do Estado do Amazonas, inscrito no CRO-AM sob o nº 11009, e está se especializando em harmonização orofacial. Em novembro de 2026 inaugurou o consultório próprio em Parintins/AM, onde atende pessoalmente cada paciente, com planejamento individual e explicação clara de cada etapa do tratamento. Do agendamento à conclusão do caso, você fala direto com o dentista e entende os cuidados e os próximos passos do seu tratamento.</p>
+</div>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--ink)"/></svg>
+
+<section class="cta"><div class="wrap reveal">
+<p class="kicker">Primeiro passo</p><h2>Agende sua avaliação e cuide do seu sorriso</h2>
+<p class="lead">A conversa é direto com o Dr. Adenilson, pelo WhatsApp.</p>
+<a class="btn-wa big" href="https://wa.me/5592992431340" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Conversar no WhatsApp</a>
+</div></section>
+<svg class="curve flip" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--paper)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--lilac)"/></svg>
+
+<section class="contact" id="contato"><div class="wrap">
+<div class="reveal"><p class="kicker">Contato</p><h2>Onde encontrar</h2><p class="lead">Consultório próprio em Parintins/AM, com agendamento direto pelo WhatsApp.</p></div>
+<div class="contact-grid">
+<div class="contact-list reveal">
+<a class="contact-item" href="https://wa.me/5592992431340" target="_blank" rel="noopener"><span class="c-icon wa-bg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span><small>WhatsApp direto</small><strong>(92) 99243-1340</strong><span class="sub">Toque para iniciar a conversa</span></span></a>
+<a class="contact-item" href="https://www.instagram.com/adenilsoncardosoo/" target="_blank" rel="noopener"><span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></span><span><small>Instagram</small><strong>@adenilsoncardosoo</strong><span class="sub">Perfil profissional do Dr. Adenilson</span></span></a>
+<div class="contact-item"><span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span><small>Consultório</small><strong>Rua das Orquídeas, 123</strong><span class="sub">Conj. João Novo, Bloco 01, próximo à Cidade Garantido, Parintins/AM</span></span></div>
+<div class="contact-item"><span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 4.8 3.4 8.4 8 10 4.6-1.6 8-5.2 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4.5"/></svg></span><span><small>Registro profissional</small><strong>CRO-AM 11009</strong><span class="sub">Adenilson Cardoso, cirurgião-dentista</span></span></div>
+</div>
+<div class="reveal"><div class="map-box">
+<div class="map-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><strong>Parintins/AM</strong><span>Rua das Orquídeas, 123, Conj. João Novo, Parintins/AM.</span></div>
+<iframe title="Mapa do consultório em Parintins/AM" src="https://www.google.com/maps?q=Rua+das+Orqu%C3%ADdeas%2C+123%2C+Conj.+Jo%C3%A3o+Novo%2C+Parintins%2FAM&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua+das+Orqu%C3%ADdeas%2C+123%2C+Conj.+Jo%C3%A3o+Novo%2C+Parintins%2FAM" target="_blank" rel="noopener">Traçar rota no Google Maps</a>
+</div><p class="map-note">Rua das Orquídeas, 123, Conj. João Novo, Bloco 01, próximo à Cidade Garantido, Parintins/AM. Para combinar o atendimento, fale pelo WhatsApp.</p></div>
+</div></div></section>
+<svg class="curve" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" style="background:var(--ink)"><path d="M0,0 L1440,0 L1440,10 C1080,72 360,72 0,10 Z" style="fill:var(--lilac)"/></svg>
+
+<footer><div class="wrap"><div class="footer-grid">
+<div class="footer-brand"><span class="brand-name">Adenilson Cardoso</span><span class="brand-sub" style="display:block;margin-top:2px">Odontologia</span>
+<p>Harmonização orofacial, facetas em resina e clínica geral. Consultório próprio em Parintins/AM.</p></div>
+<nav class="footer-links" aria-label="Links do rodapé"><a href="#inicio">Início</a><a href="#areas">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+<div class="footer-links"><a href="https://wa.me/5592992431340" target="_blank" rel="noopener">WhatsApp: (92) 99243-1340</a>
+<a href="https://www.instagram.com/adenilsoncardosoo/" target="_blank" rel="noopener">Instagram: @adenilsoncardosoo</a>
+<a href="#contato">Parintins/AM</a></div>
+</div><div class="footer-bottom"><span>© 2026 Adenilson Cardoso. Todos os direitos reservados.</span><span>CRO-AM 11009</span></div>
+</div></footer>
+
+<a class="float-wa" href="https://wa.me/5592992431340" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp com o Dr. Adenilson Cardoso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in');});return;}
+var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('in');io.unobserve(entry.target);}});},{threshold:0,rootMargin:'0px 0px 120% 0px'});
+els.forEach(function(el){io.observe(el);});setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},2500);})();
+</script>
+</body>
+</html>
